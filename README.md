@@ -1,3 +1,3 @@
 # Tyrarium Frontend
 
-By Will Brandon
+_By Will Brandon_
